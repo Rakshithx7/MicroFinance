@@ -1,4 +1,4 @@
-# Mahila-Shakti Unnati – Micro Finance
+# Micro Finance
 
 MicroFinance is an Android application developed to digitally manage savings, loans, repayments, and member records. The application replaces traditional paper-based bookkeeping with a modern and transparent digital ledger system.
 
