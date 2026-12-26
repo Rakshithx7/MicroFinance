@@ -1,6 +1,6 @@
 # Mahila-Shakti Unnati – Micro Finance
 
-Mahila-Shakti Unnati is an Android application developed for Self-Help Groups (SHGs) to digitally manage savings, loans, repayments, and member records. The application replaces traditional paper-based bookkeeping with a modern and transparent digital ledger system.
+MicroFinance is an Android application developed to digitally manage savings, loans, repayments, and member records. The application replaces traditional paper-based bookkeeping with a modern and transparent digital ledger system.
 
 This project was developed as part of the Android App Development using GenAI Internship.
 
@@ -8,7 +8,7 @@ This project was developed as part of the Android App Development using GenAI In
 
 # Project Information
 
-Project Title : Mahila-Shakti Unnati – Micro Finance    
+Project Title : Micro Finance    
 Internship Domain : Android App Development using GenAI  
 Developer : Rakshith C  
 
@@ -16,9 +16,9 @@ Developer : Rakshith C
 
 # Problem Statement
 
-Self-Help Groups (SHGs) usually maintain financial records manually using notebooks and physical registers. Managing weekly savings, loans, repayments, and balances manually often leads to errors, missing entries, calculation mistakes, and lack of transparency.
+Usually maintaining financial records manually using notebooks and physical registers are not reliable. Managing weekly savings, loans, repayments, and balances manually often leads to errors, missing entries, calculation mistakes, and lack of transparency.
 
-Mahila-Shakti Unnati solves this problem by providing a digital platform that securely manages SHG financial activities with accurate calculations, automatic updates, and easy financial tracking.
+MicroFinance solves this problem by providing a digital platform that securely manages financial activities with accurate calculations, automatic updates, and easy financial tracking.
 
 ---
 
@@ -37,7 +37,7 @@ Mahila-Shakti Unnati solves this problem by providing a digital platform that se
 
 # Proposed Solution
 
-Mahila-Shakti Unnati works as a digital accountant for women’s SHGs. The application allows users to:
+MicroFinance works as a digital accountant. The application allows users to:
 
 - Add and manage members
 - Record weekly savings
